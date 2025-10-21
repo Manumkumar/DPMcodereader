@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 35
+names: ['0', '1', '2', '3', '395.', '4', '405.', '5', '6', '7', '8', '9', 'A', 'AL241677', 'AL241679', 'AM', 'D', 'DE', 'DEK', 'DEKF', 'DEO', 'Ds', 'E', 'H', 'Hk', 'Hs', 'Jss', 'L', 'M', 'Mr', 'OGNIBENE', 'OIL-2', 'T', 'TS70', 'TS80']
+
+roboflow:
+  workspace: manu-mfyra
+  project: ocrtrainmodel-qukgz
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/manu-mfyra/ocrtrainmodel-qukgz/dataset/2
